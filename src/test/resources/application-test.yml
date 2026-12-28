@@ -1,0 +1,6 @@
+# Starts PostgreSQL in Docker. Set TEST_DB_URL to use a database that is already running.
+spring:
+  datasource:
+    url: ${TEST_DB_URL:jdbc:tc:postgresql:17-alpine:///tally}
+    username: ${TEST_DB_USER:test}
+    password: ${TEST_DB_PASSWORD:test}

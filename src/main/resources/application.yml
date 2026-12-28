@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: tally
+  config:
+    import: optional:file:.env[.properties]
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/tally}
+    username: ${DB_USER}
+    password: ${DB_PASSWORD}
+
+tally:
+  reconciliation:
+    cron: "0 0 2 * * *"
