@@ -98,7 +98,9 @@ cp .env.example .env
 docker compose up --build
 ```
 
-Then open http://localhost:8080/swagger-ui.html to see every endpoint and try it from the browser.
+On Windows you can double-click `run.bat` instead of the last two commands.
+
+Then open http://localhost:8080/swagger-ui.html to see every endpoint and try it from the browser. If port 8080 is taken, change `APP_PORT` in `.env`.
 
 ## Try it
 
